@@ -271,7 +271,9 @@ width: 700px;
     background-size:cover;
     height:700vh;
     padding: 0px 30px;
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pics/shipping.jpg");
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),;
+    background-repeat: no-repeat;
+
   }
 }
 
