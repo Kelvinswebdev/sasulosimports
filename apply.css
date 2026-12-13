@@ -250,8 +250,8 @@ width: 700px;
   color: rgb(255, 255, 255);
 }
 
-@media(max-width:920px){
-  .nav-container{
+@media(max-width:700px){
+  #bnav{
     display: none;
 
   }
@@ -274,7 +274,7 @@ width: 700px;
 
 @media(max-width:920px){
   .ruth{
-    height:90vh;
+    height:100vh;
     padding: 0px 30px;
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pics/mummy.jpg");
     background-repeat: no-repeat;
