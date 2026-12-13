@@ -268,11 +268,11 @@ width: 700px;
 
 @media(max-width:920px){
   .ruth{
-    background-size:cover;
-    height:700vh;
+    height:90vh;
     padding: 0px 30px;
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pics/shipping.jpg");
     background-repeat: no-repeat;
+    background-size:cover;
 
   }
 }
@@ -287,6 +287,30 @@ width: 700px;
 .ruth-content h1{
   font-size: 40px;
   font-weight: lighter;
+}
+
+@media(max-width:920px){
+  .ruth-content h1{
+  font-size: 30px;
+  font-weight: lighter;
+
+  }
+}
+
+.registerbutton{
+  margin-top: 30px;
+  border: 1px solid rgb(179, 179, 179);
+  background:transparent;
+
+
+}
+
+.registerbutton a{
+color: white;
+text-decoration: none;
+padding: 10px 20px;
+  display: block;
+
 }
 .ruth-content p{
   font-size: 13px;
