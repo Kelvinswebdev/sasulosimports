@@ -269,8 +269,9 @@ width: 700px;
 @media(max-width:920px){
   .ruth{
     background-size:cover;
-    height:100vh;
+    height:700vh;
     padding: 0px 30px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("pics/shipping.jpg");
   }
 }
 
