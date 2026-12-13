@@ -250,6 +250,12 @@ width: 700px;
   color: rgb(255, 255, 255);
 }
 
+@media(max-width:920px){
+  .nav-container{
+    display: none;
+
+  }
+}
 
 
 /* the styling for the main content begins here */
